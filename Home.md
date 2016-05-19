@@ -1,6 +1,6 @@
 Welcome to the xjl-realNameAuth-web wiki!
 
-启动实名注册项目需要配置：
+启动实名注册项目需要配置： <br>
 1.要在Tomcat容器中发布一个工作流，首先下载一个activiti工作流包，然后在activiti-5.19.0.2\activiti-5.19.0.2\wars路径下有两个war包，activiti-explorer.war、activiti-rest.war,copy到Tomcat中webapps目录里。然后需要修改两处数据库配置文件,(1)在activiti-explorer.war中WEB-INF目录classes目录下打开db.properties文件修改其中数据库配置文件，(2)在activiti-rest.war中WEB-INF目录classes目录下打开db.properties文件修改其数据库配置文件。<br>
 2.数据库地址：
       jdbc.driver=oracle.jdbc.driver.OracleDriver
